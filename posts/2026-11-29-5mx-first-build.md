@@ -14,6 +14,8 @@ It's most of the netBook's programs and a lot of its changes, redrawn for 640 by
 
 - Word and Sheet open and save .docx, .xlsx and other formats. Sheet has a Data menu.
 
+![A .docx file open in Word on the 5mx, with headings, bold and italic text and a list](../img/2026-11-29-5mx-first-build/word-docx-2x.png)
+
 ![Sheet on the 5mx with its Data menu open](../img/2026-11-29-5mx-first-build/sheet-data-menu-2x.png)
 
 - Tab opens a file manager and deleted files go to a Bin. Shift+Fn+Enter lets you pick which program opens a file.
@@ -27,6 +29,14 @@ It's most of the netBook's programs and a lot of its changes, redrawn for 640 by
 - You can reorder the Extras bar. Agenda has Quick add. Alarms can stop on their own and you get a list of the ones you missed.
 - There's email and calendar, a web browser, SSH, a PDF reader, a launcher, Linux, grey themes and extra typefaces.
 - You can back up C: to the card and restore it.
+
+Quick add turns a line of text into an Agenda entry:
+
+![Agenda's Quick add dialog turning the words lunch sam 1pm into an entry for tomorrow](../img/2026-11-29-5mx-first-build/quick-add-2x.png)
+
+And this is Alpine Linux running on it:
+
+![A shell on the 5mx showing Alpine Linux and 16 MB of memory](../img/2026-11-29-5mx-first-build/linux-2x.png)
 
 I also hit a bug in Psion's own code for writing to cards, which can restart the machine. That was in the emulator. The build fixes it.
 
