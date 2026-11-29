@@ -65,5 +65,3 @@ Testing that layout turned up a bug. On a second attempt, the new system could r
 Coda on a 5mx has so far been a set of programs. Starting from memory means the built-in parts can be changed too. That includes the System screen (the order of the Extras bar, Open with and finding files), Psion's own programs, the start-up pictures and the core of the system.
 
 I haven't built any of that yet. It has started once, on one machine, with one version of the system. I don't know how it behaves over several days, with the serial port, if a card is taken out, or on another 5mx. I'm also trying a second method that changes small parts of the system while it is running and keeps C:. That has only run in the emulator.
-
-There's nothing to download. A fault in this kind of code can freeze the machine and lose everything on C:. I'll post again when there is more to show.
