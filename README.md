@@ -88,6 +88,7 @@ A coda is the closing passage that finishes a piece of music. Until 14 November 
 | 18 November 2026 | [Memory back, and an alarm of its own](posts/2026-11-18-memory-back-and-alarm.md) |
 | 18 November 2026 | [Down to 9 MB](posts/2026-11-18-down-to-9-mb.md) |
 | 25 November 2026 | [Coda Beta 1.07: minor bug fixes](posts/2026-11-25-beta-1-07.md) |
+| 29 November 2026 | [A 5mx running a system from memory](posts/2026-11-29-5mx-system-from-memory.md) |
 
 
 ## Thanks
