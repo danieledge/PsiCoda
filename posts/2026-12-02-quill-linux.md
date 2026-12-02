@@ -8,7 +8,9 @@ The short version is that a lot has happened in the emulator, nothing new has be
 
 ## What I want it to be
 
-Not Linux with a Psion-shaped skin, and not a way to run EPOC programs. I want every program you get in the box to have a Linux version that behaves the way the Psion one does: the same menu key, the same sidebar, the same shortcuts. A terminal, an editor, files, agenda and contacts come first. The rest of the list can wait until those are right and I've seen them work on the real screen.
+A real alternative to EPOC on the 5mx, one you could choose to run every day. That means a Linux with its own versions of everything Psion shipped, set out so that it feels like the machine's own system: the same menu key, the same sidebar, the same shortcuts. It won't run EPOC programs. Your files will come across, but the programs are new.
+
+A terminal, an editor, files, agenda and contacts come first, because they're what I'd use most. The rest of Psion's list follows in order. It isn't an alternative until it can do what EPOC does, and it should do some things EPOC never could.
 
 ## The look
 
