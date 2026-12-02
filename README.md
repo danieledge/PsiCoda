@@ -90,6 +90,8 @@ A coda is the closing passage that finishes a piece of music. Until 14 November 
 | 25 November 2026 | [Coda Beta 1.07: minor bug fixes](posts/2026-11-25-beta-1-07.md) |
 | 29 November 2026 | [A 5mx running a system from memory](posts/2026-11-29-5mx-system-from-memory.md) |
 | 29 November 2026 | [The first Coda build for the 5mx](posts/2026-11-29-5mx-first-build.md) |
+| 30 November 2026 | [Coda on a real 5mx, and Linux](posts/2026-11-30-5mx-real-hardware.md) |
+| 2 December 2026 | [Linux on the 5mx: what two days added](posts/2026-12-02-quill-linux.md) |
 
 
 ## Thanks
